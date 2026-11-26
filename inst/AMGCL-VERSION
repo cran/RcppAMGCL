@@ -1,0 +1,30 @@
+AMGCL 1.4.5
+Upstream: https://github.com/ddemidov/amgcl
+Tag: 1.4.5
+Commit: dde264f0f8d5d0a292a3bb3709952cc4e004604e
+Archive: https://github.com/ddemidov/amgcl/archive/refs/tags/1.4.5.zip
+Archive SHA256: 5ea137e6068a8c19b72ae18e8de475c5a266a7f5c613cb8e5efd814d52d53f78
+Vendored directory: inst/include/amgcl
+License: MIT, retained in inst/licenses/AMGCL-LICENSE.md and header notices.
+Additional bundled-code copyrights and terms: inst/COPYRIGHTS and
+inst/licenses/AMGCL-THIRD-PARTY-NOTICES.txt. Original header notices retained.
+Headers are unmodified from this release unless patches are documented below.
+
+Local patch: solver/cg.hpp and solver/bicgstab.hpp guard std::cout usage
+with #ifndef AMGCL_RCPP_NO_OUTPUT. RcppAMGCL.h defines this macro to suppress
+upstream console access; solver arithmetic is unchanged. This also avoids
+access to process-wide iostream state while running R package code.
+
+Local patch: wrap OpenMP pragma directives in #ifdef _OPENMP / #endif in
+the following active CPU-backend headers so serial builds compile without
+unknown-pragma warnings or compiler diagnostic suppression. The directives
+and numerical code are unchanged when OpenMP is enabled:
+  backend/builtin.hpp
+  backend/detail/matrix_ops.hpp
+  coarsening/plain_aggregates.hpp
+  coarsening/pointwise_aggregates.hpp
+  coarsening/smoothed_aggregation.hpp
+  coarsening/tentative_prolongation.hpp
+  detail/spgemm.hpp
+  relaxation/spai0.hpp
+  reorder/cuthill_mckee.hpp

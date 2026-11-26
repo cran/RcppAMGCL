@@ -1,0 +1,49 @@
+Package: RcppAMGCL
+Type: Package
+Title: Sparse Iterative Solvers with Algebraic Multigrid
+        Preconditioning
+Version: 0.1.0
+Authors@R: c(
+    person("Santiago", "Hermo", email = "santiago.hermo@monash.edu",
+           role = c("aut", "cre", "cph")),
+    person("Denis", "Demidov", role = c("ctb", "cph"),
+           comment = "Author of the bundled AMGCL library"),
+    person("Riccardo", "Rossi", role = c("ctb", "cph"),
+           comment = "Bundled AMGCL and Kratos-derived code"),
+    person("Pooyan", "Dadvand", role = c("ctb", "cph"),
+           comment = "Bundled Kratos-derived code"),
+    person("Mohammad", "Siahatgar", role = c("ctb", "cph"),
+           comment = "Bundled AMGCL performance counters"),
+    person("Christoph", "Sohrmann", role = c("ctb", "cph"),
+           comment = "Bundled AMGCL complex value types"),
+    person("Peter", "Gamnitzer", role = c("ctb", "cph"),
+           comment = "Bundled AMGCL Chebyshev relaxation"))
+Description: Solve sparse linear systems using conjugate gradients or
+    stabilized bi-conjugate gradients with algebraic multigrid
+    preconditioning from the header-only 'AMGCL' library described by
+    Demidov (2020) <doi:10.1016/j.simpa.2020.100037>. Supports compressed sparse
+    column matrices, reusable solver objects, and optional 'OpenMP'
+    acceleration with explicit control over the number of threads. Provides
+    a reusable C++ interface for downstream packages.
+License: MIT + file LICENSE
+Copyright: See inst/COPYRIGHTS for all bundled-code copyright holders
+        and licenses, including institutional and project contributors.
+URL: https://github.com/santiagohermo/RcppAMGCL
+BugReports: https://github.com/santiagohermo/RcppAMGCL/issues
+Encoding: UTF-8
+Depends: R (>= 4.3.0)
+Imports: Matrix, methods, Rcpp
+LinkingTo: Rcpp
+SystemRequirements: GNU make; OpenMP (optional)
+NeedsCompilation: yes
+Packaged: 2026-11-05 23:17:08 UTC; sher0042
+Author: Santiago Hermo [aut, cre, cph],
+  Denis Demidov [ctb, cph] (Author of the bundled AMGCL library),
+  Riccardo Rossi [ctb, cph] (Bundled AMGCL and Kratos-derived code),
+  Pooyan Dadvand [ctb, cph] (Bundled Kratos-derived code),
+  Mohammad Siahatgar [ctb, cph] (Bundled AMGCL performance counters),
+  Christoph Sohrmann [ctb, cph] (Bundled AMGCL complex value types),
+  Peter Gamnitzer [ctb, cph] (Bundled AMGCL Chebyshev relaxation)
+Maintainer: Santiago Hermo <santiago.hermo@monash.edu>
+Repository: CRAN
+Date/Publication: 2026-11-26 11:10:10 UTC
