@@ -2,7 +2,7 @@ Package: RcppAMGCL
 Type: Package
 Title: Sparse Iterative Solvers with Algebraic Multigrid
         Preconditioning
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: c(
     person("Santiago", "Hermo", email = "santiago.hermo@monash.edu",
            role = c("aut", "cre", "cph")),
@@ -36,7 +36,7 @@ Imports: Matrix, methods, Rcpp
 LinkingTo: Rcpp
 SystemRequirements: GNU make; OpenMP (optional)
 NeedsCompilation: yes
-Packaged: 2026-11-05 23:17:08 UTC; sher0042
+Packaged: 2026-12-07 11:43:46 UTC; sher0042
 Author: Santiago Hermo [aut, cre, cph],
   Denis Demidov [ctb, cph] (Author of the bundled AMGCL library),
   Riccardo Rossi [ctb, cph] (Bundled AMGCL and Kratos-derived code),
@@ -46,4 +46,4 @@ Author: Santiago Hermo [aut, cre, cph],
   Peter Gamnitzer [ctb, cph] (Bundled AMGCL Chebyshev relaxation)
 Maintainer: Santiago Hermo <santiago.hermo@monash.edu>
 Repository: CRAN
-Date/Publication: 2026-11-26 11:10:10 UTC
+Date/Publication: 2026-12-07 15:10:16 UTC

@@ -1,7 +1,7 @@
-3696dbcd638fe369aaadac36078496ab *DESCRIPTION
+2a0ccc9984850d792a2026e2281263aa *DESCRIPTION
 f66dc64df259eaa4c1e82c56ed3c58a3 *LICENSE
 6b55d5376cdc16f21742957f304bf822 *NAMESPACE
-1209581e798ca126743f43d2d2af905b *NEWS.md
+3a8886ddd036b62fe580fa9d63c39533 *NEWS.md
 db2108681768029ac8d21c5e98d87154 *R/RcppExports.R
 4bf33e4ecd4afde2e6ce2f6945339052 *R/amgcl.R
 372624e302fa4f13516fc6c75456e954 *README.md
@@ -13,7 +13,7 @@ c6b85de460fe024c4a572d87e5a02755 *cleanup.win
 3ef1c0c3ed5a9d52237e49ebce0877a9 *inst/AMGCL-VERSION
 b0aa4e845b21677d5546a6dfae71837f *inst/CITATION
 123bea9065e14379794fe1f13c281ea3 *inst/COPYRIGHTS
-d8c5d5f29e5d2038fc96e241e60b33a0 *inst/include/RcppAMGCL.h
+9d546c3d36199c91a5ad8b7cec59f96b *inst/include/RcppAMGCL.h
 8a972b9c4cf06a1fdb5de332339fddeb *inst/include/amgcl/adapter/block_matrix.hpp
 af8b1af3b906fe557274128ec15603f6 *inst/include/amgcl/adapter/complex.hpp
 3c89381d9b04e5e13b210f82dba49d15 *inst/include/amgcl/adapter/crs_builder.hpp
@@ -160,4 +160,4 @@ b81852f02eb156937245165333e38cc8 *man/amgcl_solve.Rd
 941a1d4979568180b7d2a6a66b142a0d *src/Makevars.in
 1ff8328c09dfbe10a9359ad651625fee *src/RcppExports.cpp
 ef4ed50475441aa9fa963002033e6a6a *src/solver.cpp
-b25eba4db6168312a419cc3462b0cc80 *tests/solver.R
+81143b69e52f10c6f4ebb1bbac5fe28e *tests/solver.R
